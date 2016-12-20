@@ -15,19 +15,19 @@ These notes are to develop my own understanding of the Thinkful Python coursewor
 1. Access project root directory
 2. Create a python 3 virtual environment
 
-     python3 -m venv env
+          python3 -m venv env
 
 3. Prepare the virtual development environment
 
-     source env/bin/activate
+          source env/bin/activate
 
 4. Install project dependencies
 
-     pip install -r requirements.txt 
+          pip install -r requirements.txt 
 
 5. Create a DB
 
-     createdb <db_name>
+          createdb <db_name>
 
 
 
