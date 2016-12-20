@@ -1,6 +1,6 @@
 Welcome to the tuneful wiki!
 
-This project is to build a song management API to store and retrieve songs from a database for the tuneful application. Flask templates for the basic UI have been provided, and the focus of the details below is on the API/DB. 
+Tuneful is a Thinkful coursework project to build a song management API. The API is designed to store and retrieve songs from a database for the tuneful application. In the Thinkful materials, a basic front end is provided. These notes will cover the E2E process for setting up a Flask project, SQLAlchemy DB, creating an API & integrating with a front end built using Jinja templates. 
 
 These notes are to develop my own understanding of the Thinkful Python coursework. 
 
