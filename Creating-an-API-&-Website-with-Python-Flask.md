@@ -4,7 +4,7 @@ Tuneful is a Thinkful coursework project to build a song management API. The API
 
 These notes are to develop my own understanding of the Thinkful Python coursework. 
 
-# Steps to build a song management API using Python, Flask, SQLAlchemy
+# Steps to build a full stack application with Python, Flask, Jinja & SQLAlchemy
 
 ## Create project structure
 
