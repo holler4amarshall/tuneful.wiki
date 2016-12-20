@@ -1,0 +1,33 @@
+Welcome to the tuneful wiki!
+
+This project is to build a song management API to store and retrieve songs from a database for the tuneful application. Flask templates for the basic UI have been provided, and the focus of the details below is on the API/DB. 
+
+These notes are to develop my own understanding of the Thinkful Python coursework. 
+
+# Steps to build a song management API using Python, Flask, SQLAlchemy
+
+## Create project structure
+
+### Add basic project dependencies to requirements.txt file
+
+## Activate a virtual environment
+
+1. Access project root directory
+2. Create a python 3 virtual environment
+
+     python3 -m venv env
+
+3. Prepare the virtual development environment
+
+     source env/bin/activate
+
+4. Install project dependencies
+
+     pip install -r requirements.txt 
+
+5. Create a DB
+
+     createdb <db_name>
+
+
+
